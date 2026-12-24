@@ -12,7 +12,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="AngleSharp" Version="1.11.1" />
-		<PackageReference Include="PuppeteerSharp" Version="26.1.0" />
+		<PackageReference Include="PuppeteerSharp" Version="26.3.0" />
 	</ItemGroup>
 
 </Project>
